@@ -1,0 +1,6 @@
+# Local configuration and credentials
+/config/*.env
+/.env
+/secrets/
+*.pem
+*.key
